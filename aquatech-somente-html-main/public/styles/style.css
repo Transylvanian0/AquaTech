@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+}
+
+.header{
+    background-color:black;
+    border-bottom:2px solid #00bcd4;
+}
+
+.header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.titulo{
+    color:#00bcd4;
+}
+
+.navbar{
+    list-style:none;
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#d6a94f;
+}
+
+.traco {
+    text-decoration:none;
+    color:#d6a94f;
+}
+
+.agora a{
+    font-weight:bold;
+}
+
+.banner{
+    height:400px;
+    background-image:url("../assets/imgs/bg-jelly-fish-para-home.png");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+}
+
+.banner p{
+    color:white;
+    font-size:36px;
+    width:300px;
+}
+
+.banner span{
+    font-weight:bold;
+}
+
+.social{
+    background-color:#e5e5e5;
+    padding:40px 0;
+}
+
+.boxes{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+}
+
+.box{
+    width:250px;
+}
+
+.box img{
+    width:80px;
+    margin-bottom:10px;
+}
+
+.box h4{
+    color:#ff4c7a;
+    margin-bottom:10px;
+}
+
+.footer{
+    background-color:#2fb5c1;
+    padding:20px 0;
+    text-align:center;
+    color:white;
+}
+
+.version{
+    font-size:12px;
+}
+
+.li {}
